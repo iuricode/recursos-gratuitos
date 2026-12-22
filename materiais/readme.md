@@ -301,6 +301,7 @@ Animações Lottie, GIFs e efeitos para o front-end.
 | [Lottie (Airbnb)](https://lottie.airbnb.tech/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [LottieFiles](https://lottiefiles.com/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [Tenor](https://tenor.com/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
+| [WebGPU storm clouds](https://github.com/anriku-ventures/webgpu-storm-clouds) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 
 <div align="right">
 
