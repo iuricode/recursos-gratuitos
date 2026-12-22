@@ -67,7 +67,6 @@ Ilustrações, vetores, formas e geradores de arte para interfaces e sites.
 
 | Recurso | Idioma |
 | --- | :---: |
-| [404 illustrations](https://error404.fun/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [404 illustrations by kapwing](https://www.kapwing.com/404-illustrations) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [Absurd Design](https://absurd.design/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [Black illustrations](https://www.blackillustrations.com/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
@@ -80,9 +79,7 @@ Ilustrações, vetores, formas e geradores de arte para interfaces e sites.
 | [Design.ai](https://designs.ai/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [DrawKit](https://www.drawkit.com/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [Free Illustrations](https://freeillustrations.xyz/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
-| [Free vectors](https://all-free-download.com/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [Freebie Supply](https://freebiesupply.com/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
-| [Freellustrations](https://freellustrations.com/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [FreeVectors](https://www.freevectors.net/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [Fresh Folk](https://fresh-folk.com/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [Get Waves](https://getwaves.io/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
@@ -103,7 +100,6 @@ Ilustrações, vetores, formas e geradores de arte para interfaces e sites.
 | [Sapiens](https://sapiens.ui8.net/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [Servier Medical Art](https://smart.servier.com) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [Storytale.io](https://storytale.io/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
-| [Stubborn Generator](https://stubborn.fun/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [SVG wave](https://svgwave.in/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [Toy Faces](https://amrit.art/toy-faces) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [trianglify.io](https://trianglify.io/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
@@ -186,7 +182,6 @@ Geradores de paletas e gradientes, verificação de contraste e inspirações.
 | [Material UI Colors](https://materialuicolors.co/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [Name that Color](https://chir.ag/projects/name-that-color/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [Palette Generator](https://palettegenerator.colorion.co/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
-| [Palette List](https://www.palettelist.com/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [Paletton](https://paletton.com/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [Pigment](https://pigment.shapefactory.co/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [Scheme Color](https://www.schemecolor.com/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
@@ -214,7 +209,6 @@ Bibliotecas de fontes e ferramentas para combinar tipografias.
 | [Arabic fonts](https://arabicfonts.net/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [BeFonts](https://befonts.com/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [Convertio](https://convertio.co/png-svg/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
-| [CSS Font Stack](https://www.cssfontstack.com/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [DaFont](https://www.dafont.com/pt/) | <img src="../imagem/br.png" width="28" height="20" alt="Português"> |
 | [Font Combinations](https://www.canva.com/learn/the-ultimate-guide-to-font-pairing/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [Font Flipper](https://fontflipper.com/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
@@ -231,6 +225,7 @@ Bibliotecas de fontes e ferramentas para combinar tipografias.
 | [Glyphter](https://glyphter.com) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [Golden Ratio](https://grtcalculator.com/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [Google Fonts](https://fonts.google.com/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
+| [Modern Font Stacks](https://modernfontstacks.com/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [Netfontes](https://www.netfontes.com/) | <img src="../imagem/br.png" width="28" height="20" alt="Português"> |
 | [Urbanfonts](https://urbanfonts.com/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 
@@ -316,7 +311,6 @@ Logos de marcas e geradores de logotipos.
 | --- | :---: |
 | [Browser Logos](https://github.com/alrra/browser-logos/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [Logo Maker](https://logomakr.com/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
-| [LogoSear.ch](https://logosear.ch/search.html) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [Payment System Logos](https://github.com/mpay24/payment-logos/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [Seeklogo](https://seeklogo.com/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [VectorLogoZone](https://www.vectorlogo.zone/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
@@ -363,8 +357,6 @@ Plataformas, cursos e canais do YouTube para estudar de graça.
 | [Codecademy](https://www.codecademy.com/) | Não | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [Coursera](https://www.coursera.org/) | Não | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [CS50's Introduction to Computer Science](https://cs50.harvard.edu/x/) | Sim | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
-| [Cursae](https://www.cursae.com.br/) | Sim | <img src="../imagem/br.png" width="28" height="20" alt="Português"> |
-| [Curso de Pentest Desec](https://desecsecurity.com/curso/curso-pentest-gratuito) | Sim | <img src="../imagem/br.png" width="28" height="20" alt="Português"> |
 | [Cybrary Hacking Course](https://www.cybrary.it/) | Sim | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [DIO](https://www.dio.me/) | Sim | <img src="../imagem/br.png" width="28" height="20" alt="Português"> |
 | [FGV Online](https://educacao-executiva.fgv.br/online) | Sim | <img src="../imagem/br.png" width="28" height="20" alt="Português"> |
@@ -390,7 +382,6 @@ Plataformas, cursos e canais do YouTube para estudar de graça.
 | [Senai](https://www.sp.senai.br/unidade/online/) | Sim | <img src="../imagem/br.png" width="28" height="20" alt="Português"> |
 | [Test Automation University](https://testautomationu.applitools.com) | Sim | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [The Odin Project](https://www.theodinproject.com/) | Não | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
-| [Tim Tec](https://cursos.timtec.com.br/) | Sim | <img src="../imagem/br.png" width="28" height="20" alt="Português"> |
 | [Udemy](https://www.udemy.com/courses/development/web-development/?price=price-free&sort=popularity) | Não | <img src="../imagem/br.png" width="28" height="20" alt="Português"> |
 | [Willian Justen de Vasconcellos](https://www.udemy.com/course/git-e-github-para-iniciantes/) | Não | <img src="../imagem/br.png" width="28" height="20" alt="Português"> |
 
@@ -504,7 +495,7 @@ Blogs e sites para aprender e praticar programação.
 | [Desenvolvedor.io](https://desenvolvedor.io/) | <img src="../imagem/br.png" width="28" height="20" alt="Português"> |
 | [DevChallenge](https://devchallenge.vercel.app/) | <img src="../imagem/br.png" width="28" height="20" alt="Português"> |
 | [Edabit](https://edabit.com/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
-| [Eduardo Cuducos](https://cuducos.me/blog/) | <img src="../imagem/br.png" width="28" height="20" alt="Português"> |
+| [Eduardo Cuducos](https://cuducos.me/) | <img src="../imagem/br.png" width="28" height="20" alt="Português"> |
 | [HTML Dog](https://htmldog.com/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [JavaScript Katas](https://jskatas.org/) | <img src="../imagem/eua.png" width="28" height="20" alt="Inglês"> |
 | [Jessica Temporal](https://jtemporal.com/) | <img src="../imagem/br.png" width="28" height="20" alt="Português"> |
